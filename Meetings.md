@@ -7,3 +7,14 @@
 * Discussed intervals and method we will communicate
   * Phone
   * Microsoft Teams
+
+***
+## Meeting 2 - 9/8/2021
+
+***
+* code status
+* SRS items
+* user stories
+* ADMIN account viability
+* issue creation once SRS is complete
+* Testing of prototype and coordination of dev environments
