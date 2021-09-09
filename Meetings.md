@@ -18,3 +18,16 @@
 * ADMIN account viability
 * issue creation once SRS is complete
 * Testing of prototype and coordination of dev environments
+
+***
+## Meeting 3 - 9/8/2021
+Team + TA
+***
+* SRS expectations
+* Lab session involvement/schedule
+* project application execution environment
+  - does not need to be run in a cloud server env
+  - run/demo'd on team member's system
+* Project expectations (what is the main focus of the project)
+  - student exposure and involvement in each phase of SE process
+  - therefore we are to produce the sw product as best we can with the team we have.  Limited team => limited product features.
