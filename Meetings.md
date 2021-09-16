@@ -31,3 +31,14 @@ Team + TA
 * Project expectations (what is the main focus of the project)
   - student exposure and involvement in each phase of SE process
   - therefore we are to produce the sw product as best we can with the team we have.  Limited team => limited product features.
+***
+## Meeting 4 - 9/15/2021
+
+***
+* Code status and fixes to support Mac OS
+* Discussed Sprint 2 items
+* User stories and issues to possibly associate
+* Discussed researching project management tools similar to MS project. Looking in to GaantLab
+* Testing of prototype and coordination of dev environments
+* Discuss enhancements for next version of email client
+***
