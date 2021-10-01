@@ -42,3 +42,10 @@ Team + TA
 * Testing of prototype and coordination of dev environments
 * Discuss enhancements for next version of email client
 ***
+## Meeting 5 - 9/30/2021
+
+***
+* Discussed Sprint 2 items
+* Modified and finished out the sequence diagram and class diagram
+* Discuss enhancements for next version of email client
+***
