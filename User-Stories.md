@@ -1,4 +1,10 @@
 # User Registration
+###Description
+
+### Priority
+
+### Risks
+
 ## State requirements
 * Browse to webpage - home
 
@@ -15,6 +21,12 @@
 
 
 # Setting configuration
+###Description
+
+### Priority
+
+### Risks
+
 ## State Requirements
 * Logged in user
 
@@ -32,6 +44,12 @@
 4. Receive configuration confirmation message on screen 
 
 # User Login
+###Description
+
+### Priority
+
+### Risks
+
 ## State Requirements
 * User account created
 
