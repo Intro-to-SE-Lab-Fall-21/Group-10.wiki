@@ -11,7 +11,7 @@ The first step in using the DogPile email client website is to register as a use
 
 ## Steps
 1. Click "Register" button
-2. Enter the date into fields
+2. Enter the data into fields
 * Name
 * email
 * username
@@ -34,7 +34,7 @@ After registration, email server integration configuration is the next step in t
 
 ## Steps
 1. Click "Settings" button
-2. Enter the date into fields
+2. Enter the data into fields
 * Incoming Host
 * Incoming Port
 * Outgoing Host
@@ -58,9 +58,81 @@ After setup, the user will need to log in to access the system/inbox.  This is f
 
 ## Steps
 1. Click "Login" button
-2. Enter the date into fields
+2. Enter the data into fields
 * Username
 * Password
 3. Click "Sign In" button
 4. Webpage redirected to 'Inbox' 
 
+# Compose and Send Email
+### Description
+User will compose an email.  Entry of recipient and other particular data will be entered into provided fields.
+
+### Priority
+8
+### Risks
+3
+## State Requirements
+* User has logged in and is at the Inbox view.
+
+## Steps
+1. Click "Compose" button
+2. Enter the data into fields
+* Recipient To/CC
+* Subject
+* Body
+3. Click "Send" button
+4. Webpage redirected to 'Inbox' 
+
+# Read email
+### Description
+User will identify email message in the message list and read it once displayed.
+### Priority
+8
+### Risks
+3
+## State Requirements
+* User has logged in and is at the Inbox view.
+
+## Steps
+1. Click on an email is the list on the left side of the page
+2. Message is displayed in the reading pain of the webpage 
+
+# Reply to Email
+### Description
+User will compose an email reply.  Entry of recipient and other particular data will be entered into provided fields.
+
+### Priority
+8
+### Risks
+3
+## State Requirements
+* User has logged in and is at the Inbox view and has clicked an email and is displayed in the reading pane.
+
+## Steps
+1. Click "Reply" button
+2. Enter the data into fields
+* Recipient To/CC and subject are already entered but are editable
+* Add message to body of message
+3. Click "Send" button
+4. Webpage redirected to 'Inbox' 
+
+# Forward Email
+### Description
+User will compose an email forward.  Entry of recipient and other particular data will be entered into provided fields.
+
+### Priority
+8
+### Risks
+3
+## State Requirements
+* User has logged in and is at the Inbox view and has clicked an email and is displayed in the reading pane.
+
+## Steps
+1. Click "Forward" button
+2. Enter the data into fields
+* Recipient To/CC
+* Subject is already entered but are editable
+* Add message to body of message
+3. Click "Send" button
+4. Webpage redirected to 'Inbox' 
