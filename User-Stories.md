@@ -6,7 +6,7 @@ The first step in using the DogPile email client website is to register as a use
 1
 ### Risks
 2
-### State requirements
+### State Prerequisites
 * Browse to webpage - home
 
 ### Steps
@@ -29,7 +29,7 @@ After registration, email server integration configuration is the next step in t
 1
 ### Risks
 2
-### State Requirements
+### State Prerequisites
 * Logged in user
 
 ### Steps
@@ -53,7 +53,7 @@ After setup, the user will need to log in to access the system/inbox.  This is f
 1
 ### Risks
 3
-### State Requirements
+### State Prerequisites
 * User account created
 
 ### Steps
@@ -72,7 +72,7 @@ User will compose an email.  Entry of recipient and other particular data will b
 8
 ### Risks
 3
-### State Requirements
+### State Prerequisites
 * User has logged in and is at the Inbox view.
 
 ### Steps
@@ -91,7 +91,7 @@ User will identify email message in the message list and read it once displayed.
 8
 ### Risks
 3
-### State Requirements
+### State Prerequisites
 * User has logged in and is at the Inbox view.
 
 ### Steps
@@ -106,7 +106,7 @@ User will compose an email reply.  Entry of recipient and other particular data 
 8
 ### Risks
 3
-### State Requirements
+### State Prerequisites
 * User has logged in and is at the Inbox view and has clicked an email and is displayed in the reading pane.
 
 ### Steps
@@ -125,7 +125,7 @@ User will compose an email forward.  Entry of recipient and other particular dat
 8
 ### Risks
 3
-### State Requirements
+### State Prerequisites
 * User has logged in and is at the Inbox view and has clicked an email and is displayed in the reading pane.
 
 ### Steps
