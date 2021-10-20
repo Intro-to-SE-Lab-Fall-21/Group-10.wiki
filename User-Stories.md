@@ -23,11 +23,12 @@ The first step in using the DogPile email client website is to register as a use
 
 # Setting configuration
 ### Description
+After registration, email server integration configuration is the next step in the setup process.  This process requires the user to have special information about the email server which the user will be prompted to enter.  Failure to enter data properly returns an error.
 
 ### Priority
-
+1
 ### Risks
-
+2
 ## State Requirements
 * Logged in user
 
@@ -46,11 +47,12 @@ The first step in using the DogPile email client website is to register as a use
 
 # User Login
 ### Description
+After setup, the user will need to log in to access the system/inbox.  This is found on the 'home' page of the server.  Once logged in the user is able to access their email account/inbox.
 
 ### Priority
-
+1
 ### Risks
-
+3
 ## State Requirements
 * User account created
 
