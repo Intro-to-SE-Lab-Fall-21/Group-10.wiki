@@ -1,4 +1,4 @@
-# User Registration
+## User Registration
 ### Description
 The first step in using the DogPile email client website is to register as a user.  This process walks the user through the entry and action of registration.
 
@@ -6,10 +6,10 @@ The first step in using the DogPile email client website is to register as a use
 1
 ### Risks
 2
-## State requirements
+### State requirements
 * Browse to webpage - home
 
-## Steps
+### Steps
 1. Click "Register" button
 2. Enter the data into fields
 * Name
@@ -21,7 +21,7 @@ The first step in using the DogPile email client website is to register as a use
 4. Receive message on screen stating successful creation of account
 
 
-# Setting configuration
+## Setting configuration
 ### Description
 After registration, email server integration configuration is the next step in the setup process.  This process requires the user to have special information about the email server which the user will be prompted to enter.  Failure to enter data properly returns an error.
 
@@ -29,10 +29,10 @@ After registration, email server integration configuration is the next step in t
 1
 ### Risks
 2
-## State Requirements
+### State Requirements
 * Logged in user
 
-## Steps
+### Steps
 1. Click "Settings" button
 2. Enter the data into fields
 * Incoming Host
@@ -45,7 +45,7 @@ After registration, email server integration configuration is the next step in t
 3. Click "Save Email Server Settings" button
 4. Receive configuration confirmation message on screen 
 
-# User Login
+## User Login
 ### Description
 After setup, the user will need to log in to access the system/inbox.  This is found on the 'home' page of the server.  Once logged in the user is able to access their email account/inbox.
 
@@ -53,10 +53,10 @@ After setup, the user will need to log in to access the system/inbox.  This is f
 1
 ### Risks
 3
-## State Requirements
+### State Requirements
 * User account created
 
-## Steps
+### Steps
 1. Click "Login" button
 2. Enter the data into fields
 * Username
@@ -64,7 +64,7 @@ After setup, the user will need to log in to access the system/inbox.  This is f
 3. Click "Sign In" button
 4. Webpage redirected to 'Inbox' 
 
-# Compose and Send Email
+## Compose and Send Email
 ### Description
 User will compose an email.  Entry of recipient and other particular data will be entered into provided fields.
 
@@ -72,10 +72,10 @@ User will compose an email.  Entry of recipient and other particular data will b
 8
 ### Risks
 3
-## State Requirements
+### State Requirements
 * User has logged in and is at the Inbox view.
 
-## Steps
+### Steps
 1. Click "Compose" button
 2. Enter the data into fields
 * Recipient To/CC
@@ -84,21 +84,21 @@ User will compose an email.  Entry of recipient and other particular data will b
 3. Click "Send" button
 4. Webpage redirected to 'Inbox' 
 
-# Read email
+## Read email
 ### Description
 User will identify email message in the message list and read it once displayed.
 ### Priority
 8
 ### Risks
 3
-## State Requirements
+### State Requirements
 * User has logged in and is at the Inbox view.
 
-## Steps
+### Steps
 1. Click on an email is the list on the left side of the page
 2. Message is displayed in the reading pain of the webpage 
 
-# Reply to Email
+## Reply to Email
 ### Description
 User will compose an email reply.  Entry of recipient and other particular data will be entered into provided fields.
 
@@ -106,10 +106,10 @@ User will compose an email reply.  Entry of recipient and other particular data 
 8
 ### Risks
 3
-## State Requirements
+### State Requirements
 * User has logged in and is at the Inbox view and has clicked an email and is displayed in the reading pane.
 
-## Steps
+### Steps
 1. Click "Reply" button
 2. Enter the data into fields
 * Recipient To/CC and subject are already entered but are editable
@@ -117,7 +117,7 @@ User will compose an email reply.  Entry of recipient and other particular data 
 3. Click "Send" button
 4. Webpage redirected to 'Inbox' 
 
-# Forward Email
+## Forward Email
 ### Description
 User will compose an email forward.  Entry of recipient and other particular data will be entered into provided fields.
 
@@ -125,10 +125,10 @@ User will compose an email forward.  Entry of recipient and other particular dat
 8
 ### Risks
 3
-## State Requirements
+### State Requirements
 * User has logged in and is at the Inbox view and has clicked an email and is displayed in the reading pane.
 
-## Steps
+### Steps
 1. Click "Forward" button
 2. Enter the data into fields
 * Recipient To/CC
