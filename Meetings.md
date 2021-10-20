@@ -49,3 +49,21 @@ Team + TA
 * Modified and finished out the sequence diagram and class diagram
 * Discuss enhancements for next version of email client
 ***
+## Meeting 6 - 10/7/2021
+
+***
+* Discussed Sprint 3 items
+* Progress on deliverable.
+* What is highest priority?
+* Items to pushed to Sprint 4? (password reset)
+* user story progress
+***
+## Meeting 7 - 10/14/2021
+
+***
+* Discussed Sprint 3 items
+* CI system progress
+*   test development
+* Test cases: Format and procedure
+* Completion of User Stories
+***
