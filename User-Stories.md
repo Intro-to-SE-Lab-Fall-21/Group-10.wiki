@@ -1,10 +1,11 @@
 # User Registration
 ### Description
+The first step in using the DogPile email client website is to register as a user.  This process walks the user through the entry and action of registration.
 
 ### Priority
-
+1
 ### Risks
-
+2
 ## State requirements
 * Browse to webpage - home
 
