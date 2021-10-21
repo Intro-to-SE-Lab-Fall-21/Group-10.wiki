@@ -67,3 +67,13 @@ Team + TA
 * Test cases: Format and procedure
 * Completion of User Stories
 ***
+## Meeting 8 - 10/20/2021
+
+***
+* Discussed Sprint 3 items
+*   User Stories
+*   TestCases
+*   Test plan document plan
+*   Bug tracking and closing
+* Recap of Demo
+***
