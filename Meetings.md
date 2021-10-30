@@ -77,3 +77,12 @@ Team + TA
 *   Bug tracking and closing
 * Recap of Demo
 ***
+## Meeting 9 - 10/29/2021
+
+***
+* Discussed Sprint 4 items
+*   Allow users to change password if they remember old password, otherwise an Admin will need to change.
+*   Add searching of Trash folder to review/store unexpunged emails.
+*   Bug tracking and closing
+*   Discuss prior sprints and address any fixes we need to implement for Sprint 4
+***
